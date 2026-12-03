@@ -4,6 +4,7 @@ use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\OrganizationController;
 use App\Http\Controllers\EventController;
 use App\Http\Controllers\TaskController;
+use App\Http\Controllers\EventDiscoveryController;
 
 Route::get('/', function () {
     return view('welcome');
@@ -71,3 +72,12 @@ Route::put('/tasks/{task}', [TaskController::class, 'update'])
 
 Route::delete('/tasks/{task}', [TaskController::class, 'destroy'])
     ->name('tasks.destroy');
+
+Route::get('/discover', [EventDiscoveryController::class, 'index'])
+    ->name('discovery.index');
+
+Route::get('/discover/events/{event}', [EventDiscoveryController::class, 'show'])
+    ->name('discovery.show');
+
+Route::post('/discover/events/{event}/register', [EventDiscoveryController::class, 'register'])
+    ->name('discovery.register');
