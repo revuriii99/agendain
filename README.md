@@ -92,9 +92,9 @@ agendain/
 
 ## Team
 
-| Name | Role | Responsibilities | Contact |
+| Name | Role | Responsibilities | NIM |
 | --- | --- | --- | --- |
-| Vincentius Revi Wileri (`revuriii99`) | Full-Stack Developer | Inisialisasi proyek Laravel, implementasi fitur Event Discovery, alur registrasi peserta, dan validasi kapasitas acara | [GitHub](https://github.com/revuriii99) |
-| Nathanael David Raynandra | Full-Stack Developer | Implementasi manajemen organisasi, model keanggotaan (`OrganizationMember`), migrasi tabel, dan antarmuka organisasi | GitHub |
-| `gnarap` | Full-Stack Developer | Implementasi manajemen acara (`EventController`), skema tabel acara, validasi jadwal & status publikasi, serta antarmuka acara | [GitHub](https://github.com/gnarap) |
-| `Morpheus011` | Full-Stack Developer | Implementasi manajemen tugas kepanitiaan (`TaskController`), penugasan anggota, prioritas & status progres, serta antarmuka tugas | [GitHub](https://github.com/Morpheus011) |
+| Vincentius Revi Wileri (`revuriii99`) | Full-Stack Developer | Inisialisasi proyek Laravel, implementasi fitur Event Discovery, alur registrasi peserta, dan validasi kapasitas acara | `255150707111034` |
+| Nathanael David Raynandra | Full-Stack Developer | Implementasi manajemen organisasi, model keanggotaan (`OrganizationMember`), migrasi tabel, dan antarmuka organisasi | `255150700111048` |
+| Nara (`gnarap`) | Full-Stack Developer | Implementasi manajemen acara (`EventController`), skema tabel acara, validasi jadwal & status publikasi, serta antarmuka acara | `255150701111019` |
+| Qois (`Morpheus011`) | Full-Stack Developer | Implementasi manajemen tugas kepanitiaan (`TaskController`), penugasan anggota, prioritas & status progres, serta antarmuka tugas | `255150700111048` |
