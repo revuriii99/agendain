@@ -1,0 +1,170 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 440" width="1200" height="440" role="img" aria-label="Agendain Web Application Preview">
+  <defs>
+    <linearGradient id="canvasBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="50%" stop-color="#1E1B4B"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="indigoGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6366F1"/>
+      <stop offset="100%" stop-color="#8B5CF6"/>
+    </linearGradient>
+    <linearGradient id="emeraldGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10B981"/>
+      <stop offset="100%" stop-color="#34D399"/>
+    </linearGradient>
+    <linearGradient id="amberGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#FBBF24"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Main Showcase Canvas -->
+  <rect width="1200" height="440" rx="20" fill="url(#canvasBg)"/>
+  <!-- Subtle Glow Orbs -->
+  <circle cx="220" cy="70" r="180" fill="#6366F1" fill-opacity="0.12"/>
+  <circle cx="980" cy="370" r="200" fill="#8B5CF6" fill-opacity="0.12"/>
+
+  <!-- ==================== LEFT CARD: ORGANIZATIONS ==================== -->
+  <g transform="translate(32, 54)">
+    <rect width="340" height="332" rx="14" fill="#111827" stroke="#334155" stroke-width="1.5"/>
+    <!-- Browser Bar -->
+    <rect width="340" height="34" rx="14" fill="#1E293B"/>
+    <rect y="20" width="340" height="14" fill="#1E293B"/>
+    <circle cx="18" cy="17" r="4.5" fill="#EF4444"/>
+    <circle cx="33" cy="17" r="4.5" fill="#F59E0B"/>
+    <circle cx="48" cy="17" r="4.5" fill="#10B981"/>
+    <rect x="74" y="9" width="180" height="16" rx="6" fill="#0F172A"/>
+    <text x="164" y="20" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="9" text-anchor="middle">agendain.test/organizations</text>
+
+    <!-- Header -->
+    <text x="20" y="64" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="700">Organizations</text>
+    <text x="20" y="80" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10">Kelola organisasi &amp; keanggotaan</text>
+    <rect x="242" y="50" width="78" height="24" rx="6" fill="url(#indigoGrad)"/>
+    <text x="281" y="65" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" text-anchor="middle">+ New Org</text>
+
+    <!-- Org Item 1 -->
+    <rect x="20" y="98" width="300" height="64" rx="10" fill="#1E293B" stroke="#334155" stroke-width="1"/>
+    <rect x="32" y="112" width="36" height="36" rx="8" fill="#4F46E5" fill-opacity="0.25"/>
+    <text x="50" y="135" fill="#A5B4FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" text-anchor="middle">HM</text>
+    <text x="80" y="124" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="600">Himpunan Mahasiswa TI</text>
+    <text x="80" y="140" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10">Universitas Brawijaya</text>
+    <rect x="244" y="118" width="64" height="20" rx="10" fill="#312E81"/>
+    <text x="276" y="131" fill="#C7D2FE" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="9" font-weight="600" text-anchor="middle">42 Members</text>
+
+    <!-- Org Item 2 -->
+    <rect x="20" y="174" width="300" height="64" rx="10" fill="#1E293B" stroke="#334155" stroke-width="1"/>
+    <rect x="32" y="188" width="36" height="36" rx="8" fill="#10B981" fill-opacity="0.22"/>
+    <text x="50" y="211" fill="#6EE7B7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" text-anchor="middle">GD</text>
+    <text x="80" y="200" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="600">GDG on Campus</text>
+    <text x="80" y="216" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10">FILKOM Community</text>
+    <rect x="244" y="194" width="64" height="20" rx="10" fill="#064E3B"/>
+    <text x="276" y="207" fill="#A7F3D0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="9" font-weight="600" text-anchor="middle">28 Members</text>
+
+    <!-- Org Item 3 -->
+    <rect x="20" y="250" width="300" height="64" rx="10" fill="#1E293B" stroke="#334155" stroke-width="1"/>
+    <rect x="32" y="264" width="36" height="36" rx="8" fill="#F59E0B" fill-opacity="0.22"/>
+    <text x="50" y="287" fill="#FDE68A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" text-anchor="middle">BC</text>
+    <text x="80" y="276" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="600">BEM Fakultas</text>
+    <text x="80" y="292" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10">Student Executive Board</text>
+    <rect x="244" y="270" width="64" height="20" rx="10" fill="#78350F"/>
+    <text x="276" y="283" fill="#FDE68A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="9" font-weight="600" text-anchor="middle">65 Members</text>
+  </g>
+
+  <!-- ==================== CENTER HERO CARD: EVENT DISCOVERY & MANAGEMENT ==================== -->
+  <g transform="translate(390, 26)">
+    <rect width="420" height="388" rx="16" fill="#0F172A" stroke="#6366F1" stroke-width="2"/>
+    <!-- Browser Bar -->
+    <rect width="420" height="38" rx="16" fill="#1E293B"/>
+    <rect y="22" width="420" height="16" fill="#1E293B"/>
+    <circle cx="20" cy="19" r="5" fill="#EF4444"/>
+    <circle cx="37" cy="19" r="5" fill="#F59E0B"/>
+    <circle cx="54" cy="19" r="5" fill="#10B981"/>
+    <rect x="86" y="10" width="248" height="18" rx="7" fill="#0F172A"/>
+    <text x="210" y="22" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="500" text-anchor="middle">agendain.test/discover</text>
+
+    <!-- Top Nav Pills -->
+    <text x="24" y="68" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="17" font-weight="800">Agendain</text>
+    <rect x="116" y="54" width="64" height="20" rx="10" fill="#312E81"/>
+    <text x="148" y="67" fill="#C7D2FE" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="9" font-weight="600" text-anchor="middle">Discover</text>
+    <text x="206" y="67" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10">Events</text>
+    <text x="258" y="67" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10">Tasks</text>
+    <text x="304" y="67" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10">Organizations</text>
+
+    <!-- Featured Event Banner -->
+    <rect x="24" y="88" width="372" height="148" rx="12" fill="url(#indigoGrad)"/>
+    <rect x="38" y="102" width="76" height="20" rx="10" fill="#FFFFFF" fill-opacity="0.2"/>
+    <text x="76" y="115" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="9" font-weight="700" text-anchor="middle">PUBLISHED</text>
+    <text x="38" y="148" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="18" font-weight="800">Tech Summit &amp; Hackathon 2026</text>
+    <text x="38" y="168" fill="#E0E7FF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11">Himpunan Mahasiswa TI  •  Auditorium G2</text>
+    <text x="38" y="186" fill="#C7D2FE" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10">12 Dec 2026, 09:00 WIB  •  Capacity: 120 / 150</text>
+    <rect x="38" y="198" width="116" height="26" rx="7" fill="#FFFFFF"/>
+    <text x="96" y="215" fill="#4338CA" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="700" text-anchor="middle">Register for Event</text>
+
+    <!-- Upcoming Event Card 1 -->
+    <rect x="24" y="250" width="178" height="118" rx="12" fill="#1E293B" stroke="#334155" stroke-width="1"/>
+    <rect x="36" y="262" width="58" height="16" rx="8" fill="#064E3B"/>
+    <text x="65" y="273" fill="#6EE7B7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="8.5" font-weight="600" text-anchor="middle">OPEN</text>
+    <text x="36" y="298" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="700">UI/UX Workshop</text>
+    <text x="36" y="314" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="9.5">GDG on Campus</text>
+    <text x="36" y="330" fill="#64748B" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="9">18 Dec • Lab Komputer 3</text>
+    <rect x="36" y="340" width="154" height="18" rx="5" fill="#334155"/>
+    <text x="113" y="352" fill="#E2E8F0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="9" font-weight="600" text-anchor="middle">View Details →</text>
+
+    <!-- Upcoming Event Card 2 -->
+    <rect x="218" y="250" width="178" height="118" rx="12" fill="#1E293B" stroke="#334155" stroke-width="1"/>
+    <rect x="230" y="262" width="58" height="16" rx="8" fill="#064E3B"/>
+    <text x="259" y="273" fill="#6EE7B7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="8.5" font-weight="600" text-anchor="middle">OPEN</text>
+    <text x="230" y="298" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="700">Laravel Study Jam</text>
+    <text x="230" y="314" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="9.5">BEM Fakultas</text>
+    <text x="230" y="330" fill="#64748B" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="9">22 Dec • Ruang F2.1</text>
+    <rect x="230" y="340" width="154" height="18" rx="5" fill="#334155"/>
+    <text x="307" y="352" fill="#E2E8F0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="9" font-weight="600" text-anchor="middle">View Details →</text>
+  </g>
+
+  <!-- ==================== RIGHT CARD: TASK MANAGEMENT ==================== -->
+  <g transform="translate(828, 54)">
+    <rect width="340" height="332" rx="14" fill="#111827" stroke="#334155" stroke-width="1.5"/>
+    <!-- Browser Bar -->
+    <rect width="340" height="34" rx="14" fill="#1E293B"/>
+    <rect y="20" width="340" height="14" fill="#1E293B"/>
+    <circle cx="18" cy="17" r="4.5" fill="#EF4444"/>
+    <circle cx="33" cy="17" r="4.5" fill="#F59E0B"/>
+    <circle cx="48" cy="17" r="4.5" fill="#10B981"/>
+    <rect x="74" y="9" width="180" height="16" rx="6" fill="#0F172A"/>
+    <text x="164" y="20" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="9" text-anchor="middle">agendain.test/tasks</text>
+
+    <!-- Header -->
+    <text x="20" y="64" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="700">Event Tasks</text>
+    <text x="20" y="80" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10">Delegasi &amp; pantau progres panitia</text>
+    <rect x="242" y="50" width="78" height="24" rx="6" fill="url(#indigoGrad)"/>
+    <text x="281" y="65" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" text-anchor="middle">+ Add Task</text>
+
+    <!-- Task Item 1 -->
+    <rect x="20" y="98" width="300" height="64" rx="10" fill="#1E293B" stroke="#334155" stroke-width="1"/>
+    <rect x="32" y="110" width="44" height="16" rx="8" fill="#7F1D1D"/>
+    <text x="54" y="121" fill="#FCA5A5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="8.5" font-weight="700" text-anchor="middle">HIGH</text>
+    <rect x="234" y="110" width="74" height="16" rx="8" fill="#1E3A8A"/>
+    <text x="271" y="121" fill="#93C5FD" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="8.5" font-weight="600" text-anchor="middle">In Progress</text>
+    <text x="32" y="142" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="600">Konfirmasi Speaker &amp; Rundown</text>
+    <text x="32" y="155" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="9">Tech Summit 2026 • Due 10 Dec</text>
+
+    <!-- Task Item 2 -->
+    <rect x="20" y="174" width="300" height="64" rx="10" fill="#1E293B" stroke="#334155" stroke-width="1"/>
+    <rect x="32" y="186" width="54" height="16" rx="8" fill="#78350F"/>
+    <text x="59" y="197" fill="#FDE68A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="8.5" font-weight="700" text-anchor="middle">MEDIUM</text>
+    <rect x="242" y="186" width="66" height="16" rx="8" fill="#064E3B"/>
+    <text x="275" y="197" fill="#6EE7B7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="8.5" font-weight="600" text-anchor="middle">Completed</text>
+    <text x="32" y="218" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="600">Publikasi Poster &amp; Link Registrasi</text>
+    <text x="32" y="231" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="9">UI/UX Workshop • Due 14 Dec</text>
+
+    <!-- Task Item 3 -->
+    <rect x="20" y="250" width="300" height="64" rx="10" fill="#1E293B" stroke="#334155" stroke-width="1"/>
+    <rect x="32" y="262" width="40" height="16" rx="8" fill="#1E293B" stroke="#475569" stroke-width="1"/>
+    <text x="52" y="273" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="8.5" font-weight="700" text-anchor="middle">LOW</text>
+    <rect x="248" y="262" width="60" height="16" rx="8" fill="#334155"/>
+    <text x="278" y="273" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="8.5" font-weight="600" text-anchor="middle">Pending</text>
+    <text x="32" y="294" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="600">Persiapan Sertifikat Peserta</text>
+    <text x="32" y="307" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="9">Laravel Study Jam • Due 20 Dec</text>
+  </g>
+</svg>
