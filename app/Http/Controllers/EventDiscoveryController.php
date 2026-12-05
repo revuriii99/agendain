@@ -3,81 +3,64 @@
 namespace App\Http\Controllers;
 
 use App\Models\Event;
-use App\Models\EventRegistration;
 use Illuminate\Http\Request;
 
 class EventDiscoveryController extends Controller
 {
-    public function index()
+    /** Halaman beranda publik. */
+    public function home()
     {
-        $events = Event::with('organization')
-            ->where('status', 'published')
-            ->where('starts_at', '>=', now())
-            ->latest()
+        $events = $this->publicEvents()->take(6)->get();
+
+        return view('home', compact('events'));
+    }
+
+    /** Daftar acara publik dengan pencarian dan filter kategori. */
+    public function index(Request $request)
+    {
+        $events = $this->publicEvents()
+            ->when($request->filled('q'), function ($query) use ($request) {
+                $query->where(function ($q) use ($request) {
+                    $q->where('title', 'like', '%' . $request->q . '%')
+                        ->orWhere('location', 'like', '%' . $request->q . '%')
+                        ->orWhereHas('organization', fn ($o) => $o->where('name', 'like', '%' . $request->q . '%'));
+                });
+            })
+            ->when($request->filled('category'), fn ($q) => $q->where('category', $request->category))
             ->get();
 
-        return view('discovery.index', compact('events'));
+        // Permintaan AJAX hanya menerima potongan HTML daftar acara.
+        if ($request->ajax()) {
+            return view('discovery.partials.event-grid', compact('events'));
+        }
+
+        $categories = Event::CATEGORIES;
+
+        return view('discovery.index', compact('events', 'categories'));
     }
 
     public function show(Event $event)
     {
-        if ($event->status !== 'published') {
+        if (! in_array($event->status, ['published', 'completed', 'cancelled'])) {
             abort(404);
         }
 
         $event->load('organization');
+        $registeredCount = $event->registeredCount();
 
-        $registeredCount = $event->registrations()
-            ->where('status', 'registered')
-            ->count();
+        $registration = auth()->check()
+            ? $event->registrations()->where('user_id', auth()->id())->first()
+            : null;
 
-        return view('discovery.show', compact(
-            'event',
-            'registeredCount'
-        ));
+        return view('discovery.show', compact('event', 'registeredCount', 'registration'));
     }
 
-    public function register(Request $request, Event $event)
+    private function publicEvents()
     {
-        if ($event->status !== 'published') {
-            abort(404);
-        }
-
-        if ($event->registration_deadline_at &&
-            now()->greaterThan($event->registration_deadline_at)) {
-            return back()->with('error', 'Registration deadline has passed.');
-        }
-
-        $validated = $request->validate([
-            'participant_name' => 'required|string|max:255',
-            'email' => 'required|email|max:255',
-        ]);
-
-        $registeredCount = $event->registrations()
-            ->where('status', 'registered')
-            ->count();
-
-        if ($event->capacity !== null &&
-            $registeredCount >= $event->capacity) {
-            return back()->with('error', 'Event capacity is full.');
-        }
-
-        $alreadyRegistered = EventRegistration::where('event_id', $event->id)
-            ->where('email', $validated['email'])
-            ->exists();
-
-        if ($alreadyRegistered) {
-            return back()->with('error', 'This email is already registered.');
-        }
-
-        EventRegistration::create([
-            'event_id' => $event->id,
-            'participant_name' => $validated['participant_name'],
-            'email' => $validated['email'],
-            'status' => 'registered',
-        ]);
-
-        return redirect()->route('discovery.show', $event)
-            ->with('success', 'Registration successful!');
+        return Event::with('organization')
+            ->withCount(['registrations as registered_count' => fn ($q) => $q->where('status', 'registered')])
+            ->where('status', 'published')
+            ->where('starts_at', '>=', now())
+            ->orderBy('starts_at');
     }
 }
