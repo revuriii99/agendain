@@ -14,10 +14,12 @@ class EventRegistration extends Model
         'email',
         'status',
         'registered_at',
+        'checked_in_at',
     ];
 
     protected $casts = [
         'registered_at' => 'datetime',
+        'checked_in_at' => 'datetime',
     ];
 
     public function event(): BelongsTo
