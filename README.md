@@ -65,4 +65,4 @@ Buka `http://localhost:8000` di browser.
 
 ## Mata Kuliah
 
-Pengembangan Aplikasi Web (PAW) — Teknik Informatika D, FILKOM Universitas Brawijaya
+Pengembangan Aplikasi Web (PAW) — Teknologi Informasi D, FILKOM Universitas Brawijaya
