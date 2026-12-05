@@ -1,77 +1,25 @@
-<!DOCTYPE html>
-<html>
-<head>
-    <title>Edit Event</title>
-</head>
-<body>
-    <h1>Edit Event</h1>
+@extends('layouts.app')
 
-    <form action="{{ route('events.update', $event) }}" method="POST">
+@section('title', 'Edit Acara')
+
+@section('content')
+<div class="page-header">
+    <div>
+        <h1>Edit Acara</h1>
+        <p>{{ $event->title }}</p>
+    </div>
+</div>
+
+<div class="card form-card">
+    <form method="POST" action="{{ route('events.update', $event) }}" enctype="multipart/form-data">
         @csrf
         @method('PUT')
+        @include('events.partials.form')
 
-        <label>Organization</label>
-        <select name="organization_id" required>
-            @foreach($organizations as $organization)
-                <option value="{{ $organization->id }}"
-                    {{ $event->organization_id == $organization->id ? 'selected' : '' }}>
-                    {{ $organization->name }}
-                </option>
-            @endforeach
-        </select>
-
-        <br><br>
-
-        <label>Event Title</label>
-        <input type="text" name="title" value="{{ $event->title }}" required>
-
-        <br><br>
-
-        <label>Description</label>
-        <textarea name="description">{{ $event->description }}</textarea>
-
-        <br><br>
-
-        <label>Location</label>
-        <input type="text" name="location" value="{{ $event->location }}">
-
-        <br><br>
-
-        <label>Start Date and Time</label>
-        <input type="datetime-local" name="starts_at"
-            value="{{ $event->starts_at->format('Y-m-d\TH:i') }}" required>
-
-        <br><br>
-
-        <label>End Date and Time</label>
-        <input type="datetime-local" name="ends_at"
-            value="{{ $event->ends_at->format('Y-m-d\TH:i') }}" required>
-
-        <br><br>
-
-        <label>Registration Deadline</label>
-        <input type="datetime-local" name="registration_deadline_at"
-            value="{{ $event->registration_deadline_at?->format('Y-m-d\TH:i') }}">
-
-        <br><br>
-
-        <label>Capacity</label>
-        <input type="number" name="capacity" min="1"
-            value="{{ $event->capacity }}">
-
-        <br><br>
-
-        <label>Status</label>
-        <select name="status" required>
-            <option value="draft" {{ $event->status == 'draft' ? 'selected' : '' }}>Draft</option>
-            <option value="published" {{ $event->status == 'published' ? 'selected' : '' }}>Published</option>
-        </select>
-
-        <br><br>
-
-        <button type="submit">Update Event</button>
+        <div class="form-actions">
+            <button type="submit" class="btn btn-primary">Simpan Perubahan</button>
+            <a href="{{ route('events.show', $event) }}" class="btn">Batal</a>
+        </div>
     </form>
-
-    <a href="{{ route('events.index') }}">Back</a>
-</body>
-</html>
+</div>
+@endsection
