@@ -1,32 +1,24 @@
-<!DOCTYPE html>
-<html>
-<head>
-    <title>Create Organization</title>
-</head>
-<body>
-    <h1>Create Organization</h1>
+@extends('layouts.app')
 
-    <form action="{{ route('organizations.store') }}" method="POST">
+@section('title', 'Buat Organisasi')
+
+@section('content')
+<div class="page-header">
+    <div>
+        <h1>Buat Organisasi</h1>
+        <p>Anda akan otomatis menjadi owner organisasi ini.</p>
+    </div>
+</div>
+
+<div class="card form-card">
+    <form method="POST" action="{{ route('organizations.store') }}">
         @csrf
+        @include('organizations.partials.form')
 
-        <label>Organization Name</label>
-        <input type="text" name="name" required>
-
-        <br><br>
-
-        <label>Institution</label>
-        <input type="text" name="institution">
-
-        <br><br>
-
-        <label>Description</label>
-        <textarea name="description"></textarea>
-
-        <br><br>
-
-        <button type="submit">Save Organization</button>
+        <div class="form-actions">
+            <button type="submit" class="btn btn-primary">Simpan</button>
+            <a href="{{ route('organizations.index') }}" class="btn">Batal</a>
+        </div>
     </form>
-
-    <a href="{{ route('organizations.index') }}">Back</a>
-</body>
-</html>
+</div>
+@endsection
